@@ -1,6 +1,10 @@
-# Awake
+<p align="center">
+  <img src="docs/icon.png" width="160" alt="Awake 图标">
+</p>
 
-macOS 菜单栏小工具，一键切换 Mac 的休眠行为。需要 macOS 13 及以上版本。
+<h1 align="center">Awake</h1>
+
+<p align="center">macOS 菜单栏小工具，一键切换 Mac 的休眠行为。需要 macOS 13 及以上版本。</p>
 
 | 模式 | 菜单栏图标 | 实现方式 |
 | --- | --- | --- |
